@@ -10,4 +10,3 @@ Exit Status
 | Failed to create a directory of logs.      | 20            |
 | File path is given as a directory of logs. | 21            |
 | Required commands are not found.           | 127           |
-| Terminated by Ctl-C or SIGINT.             | 130           |
