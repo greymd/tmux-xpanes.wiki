@@ -1,12 +1,12 @@
 Exit Status
 ==================
 
-| Description                                | Exit status   |
-| -------------                              | ------------- |
-| Exit successfully                          | 0             |
-| Undefined or General errors.               | 1             |
-| Invalid option/argument.                   | 4             |
-| Cannot open tty to attach new session.     | 5             |
-| Failed to create a directory of logs.      | 20            |
-| File path is given as a directory of logs. | 21            |
-| Required commands are not found.           | 127           |
+| Description                               | Exit status |
+|-------------------------------------------|-------------|
+| Exit successfully                         | 0           |
+| Undefined or General errors.              | 1           |
+| Invalid option/argument.                  | 4           |
+| Could not open tty.                       | 5           |
+| Failed to create a directory for logging. | 20          |
+| Directory for logging is not writable.    | 21          |
+| Necessary commands are not found.         | 127         |
