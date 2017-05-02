@@ -1,1 +1,1 @@
-![png image](wiki/img/xpanes_logo_png)
+![png image](wiki/greymd/tmux-xpanes/img/xpanes_logo_1.png)
