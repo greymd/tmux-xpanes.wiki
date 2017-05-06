@@ -18,7 +18,7 @@ $ sudo apt-get install tmux-xpanes
 (As of May 2017)
 
 # References
- * [Launchpad](https://launchpad.net/~greymd/+archive/ubuntu/tmux-xpanes)
+ * [Launchpad -- tmux-xpanes](https://launchpad.net/~greymd/+archive/ubuntu/tmux-xpanes)
    + Uploaded archive.
- * [Github](https://github.com/greymd/tmux-xpanes-deb)
+ * [Github -- tmux-xpanes-deb](https://github.com/greymd/tmux-xpanes-deb)
    + Source code of deb file.
