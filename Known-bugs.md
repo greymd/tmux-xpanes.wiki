@@ -1,0 +1,21 @@
+Multi-byte character support
+------------------
+
+Command with any multi-byte characters like this does not work.
+
+```
+$ xpanes -c 'echo {}' "あ" "い" "う"
+```
+
+Because of the `tmux send-keys` does not support it.
+Issue: https://github.com/greymd/tmux-xpanes/issues/21
+
+Logging feature
+------------------
+
+Logging feature provided by `--log` option does not work properly.
+
+| tmux version | Description |
+| ------------ | ------ |
+| tmux 1.8     | With `--stay` option logging is not started. After attaching tmux session, logging starts properly. |
+| tmux 2.3     | Because of the known bug (https://github.com/tmux/tmux/issues/594). Log files will be corrupted file. |
