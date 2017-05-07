@@ -1,12 +1,3 @@
-# Installation
-
-```bash
-$ sudo add-apt-repository ppa:greymd/tmux-xpanes
-
-$ sudo apt-get update
-$ sudo apt-get install tmux-xpanes
-```
-
 # Supported Ubuntu versions
 
 * Trusty
