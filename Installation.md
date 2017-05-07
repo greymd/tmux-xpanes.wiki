@@ -28,14 +28,18 @@ After the plugin is enabled, zsh completion for `xpanes` command is activated as
 
 ### [zplug](https://zplug.sh)
 
+Add this line to `~/.zshrc`.
+
 ```sh
 zplug "greymd/tmux-xpanes"
 ```
 
 ### [Antigen](https://github.com/zsh-users/antigen)
 
+Add this line to `~/.zshrc`.
+
 ```sh
-$ antigen bundle "greymd/tmux-xpanes"
+antigen bundle "greymd/tmux-xpanes"
 ```
 
 ## Manual Installation
