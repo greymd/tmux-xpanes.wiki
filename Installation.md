@@ -4,10 +4,10 @@ After add PPA repository and install with `apt` command.
 Supported Ubuntu version is [here](https://github.com/greymd/tmux-xpanes/wiki/deb-package).
 
 ```sh
-# Add PPA repository.
-$ sudo add-apt-repository ppa:greymd/tmux-xpanes
+# Install `add-apt-repository` command, if necessary.
+$ sudo apt install software-properties-common
 
-# Installing.
+$ sudo add-apt-repository ppa:greymd/tmux-xpanes
 $ sudo apt update
 $ sudo apt install tmux-xpanes
 ```
