@@ -1,7 +1,5 @@
 Multi-byte characters are not supported
 ------------------
-Tmux version less than 2.4
-
 Command with any multi-byte characters like this does not work.
 
 ```
