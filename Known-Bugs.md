@@ -13,9 +13,9 @@ Issue: https://github.com/greymd/tmux-xpanes/issues/21
 Logging feature
 ------------------
 
-Logging feature provided by `--log` option does not work properly.
+Logging feature provided by `--log` option does not work correctly.
 
 | tmux version | Description |
 | ------------ | ------ |
-| tmux 1.8     | With `--stay` option logging is not started. After attaching tmux session, logging starts properly. |
+| tmux 1.8     | With `--stay` option logging is not started. After attaching tmux session, logging starts correctly. |
 | tmux 2.3     | Because of the known bug (https://github.com/tmux/tmux/issues/594). Log files will be corrupted file. |
