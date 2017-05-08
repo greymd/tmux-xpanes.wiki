@@ -18,4 +18,4 @@ Logging feature provided by `--log` option does not work correctly in case of pa
 | tmux version | Description |
 | ------------ | ------ |
 | tmux 1.8     | Logging is not started with `--stay` option. After attaching tmux session, logging starts correctly. |
-| tmux 2.3     | Because of the known bug (https://github.com/tmux/tmux/issues/594). Log files will be corrupted file. |
+| tmux 2.3     | Because of the known bug (https://github.com/tmux/tmux/issues/594). Log files will be corrupted one. |
