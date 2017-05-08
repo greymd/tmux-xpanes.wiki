@@ -1,4 +1,4 @@
-Multi-byte character support
+Multi-byte characters are not supported
 ------------------
 
 Command with any multi-byte characters like this does not work.
