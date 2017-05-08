@@ -13,7 +13,7 @@ Issue: https://github.com/greymd/tmux-xpanes/issues/21
 
 | tmux version  |
 | ------------  |
-| less than 2.4 |
+| less than or equal to 2.3 |
 
 It seems that tmux 2.4 supports multibyte characters.
 Please refer to the comment of this issue: https://github.com/greymd/tmux-xpanes/issues/21
