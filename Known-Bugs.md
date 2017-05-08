@@ -13,7 +13,7 @@ Issue: https://github.com/greymd/tmux-xpanes/issues/21
 Logging feature
 ------------------
 
-Logging feature provided by `--log` option does not work correctly.
+Logging feature provided by `--log` option does not work correctly in case of particular tmux versions.
 
 | tmux version | Description |
 | ------------ | ------ |
