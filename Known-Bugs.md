@@ -1,5 +1,6 @@
 Multi-byte characters are not supported
 ------------------
+Tmux version less than 2.4
 
 Command with any multi-byte characters like this does not work.
 
@@ -9,6 +10,13 @@ $ xpanes -c 'echo {}' "あ" "い" "う"
 
 Because of the `tmux send-keys` does not support it.
 Issue: https://github.com/greymd/tmux-xpanes/issues/21
+
+| tmux version  |
+| ------------  |
+| less than 2.4 |
+
+It seems that tmux 2.4 supports multibyte characters.
+
 
 Logging feature
 ------------------
