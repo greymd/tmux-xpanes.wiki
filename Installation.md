@@ -1,4 +1,4 @@
-## With `apt-get` (For Ubuntu users)
+## With `apt` (For Ubuntu users)
 
 After add PPA repository and install with `apt` command.
 Supported Ubuntu version is [here](https://github.com/greymd/tmux-xpanes/wiki/deb-package).
