@@ -89,13 +89,11 @@ source /path/to/tmux-xpanes/activate.sh
 
 ```sh
 # Download from Github
-$ wget https://raw.githubusercontent.com/greymd/tmux-xpanes/master/bin/xpanes -O /usr/local/bin/xpanes
+$ wget https://raw.githubusercontent.com/greymd/tmux-xpanes/master/bin/xpanes -O ./xpanes
 
 # Let it be executable.
-$ chmod +x /usr/local/bin/xpanes
-```
+$ chmod +x ./xpanes
 
-```sh
 # Execute
 $ ./xpanes ARG1 ARG2 ARG3 ...
 ```
