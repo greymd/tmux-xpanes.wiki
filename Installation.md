@@ -1,7 +1,6 @@
-## With `apt` (For Ubuntu users)
+## With package managers:
 
-After add PPA repository and install with `apt` command.
-Supported Ubuntu version is [here](https://github.com/greymd/tmux-xpanes/wiki/deb-package).
+#### On Debian based distros:
 
 ```sh
 # Install `add-apt-repository` command, if necessary.
@@ -12,17 +11,41 @@ $ sudo apt update
 $ sudo apt install tmux-xpanes
 ```
 
-## With [Homebrew](https://github.com/Homebrew/brew) (for macOS users)
+Add PPA repository and install with `apt` command.
+Supported Ubuntu version is [here](https://github.com/greymd/tmux-xpanes/wiki/deb-package).
+
+#### On macOS with [Homebrew](https://github.com/Homebrew/brew):
 
 ```sh
-# tap the repository.
-$ brew tap greymd/tools
-
-# Installing.
 $ brew install tmux-xpanes
 ```
 
-## With Zsh plugin managers
+#### On EPEL based distros:
+
+```sh
+$ yum install https://github.com/greymd/tmux-xpanes/releases/download/v2.2.3/tmux-xpanes_v2.2.3.rpm
+```
+
+#### On Arch Linux based distros:
+
+```sh
+$ yaourt tmux-xpanes
+```
+
+Please install base-devel with `pacman --sync --refresh base-devel` if necessary.
+The package is registered to [AUR](https://aur.archlinux.org/packages/tmux-xpanes/).
+
+<!-- 
+#### On Gentoo based distros:
+
+```sh
+$ emerge tmux-xpanes
+```
+
+Package is [here](https://packages.gentoo.org/packages/app-misc/tmux-xpanes).
+-->
+
+## With Zsh plugin managers:
 
 **Attention:** With this way, tmux have to be installed manually.
 
