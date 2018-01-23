@@ -35,15 +35,14 @@ $ yaourt tmux-xpanes
 Please install base-devel with `pacman --sync --refresh base-devel` if necessary.
 The package is registered to [AUR](https://aur.archlinux.org/packages/tmux-xpanes/).
 
-<!-- 
 #### On Gentoo based distros:
 
 ```sh
-$ emerge tmux-xpanes
+$ emerge --ask tmux-xpanes
 ```
 
 Package is [here](https://packages.gentoo.org/packages/app-misc/tmux-xpanes).
--->
+Execute `echo 'ACCEPT_KEYWORDS="~amd64"' >> /etc/portage/make.conf`, if necessary.
 
 ## With Zsh plugin managers:
 
