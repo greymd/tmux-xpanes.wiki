@@ -14,3 +14,5 @@ $ export TMUX_XPANES_PANE_BORDER_FORMAT="#(echo #T | grep root && echo '#[bg=red
 
 $ xpanes -t -c 'ssh {}@host' user1 root user2
 ```
+
+![png image](https://raw.githubusercontent.com/wiki/greymd/tmux-xpanes/img/sshroot_pane_title.png)
