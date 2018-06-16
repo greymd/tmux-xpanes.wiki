@@ -4,6 +4,9 @@
 $ xpanes -t AAAAA BBBBB CCCCC
 ```
 
+![png image](https://raw.githubusercontent.com/wiki/greymd/tmux-xpanes/img/default_pane_title.png)
+
+
 ### Show the attractive notification when the argument is `root`
 
 ```bash
