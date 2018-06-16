@@ -1,0 +1,13 @@
+### Default
+
+```bash
+$ xpanes -t AAA BBB CCC
+```
+
+### Show the attractive notification when the argument is `root`
+
+```bash
+$ export TMUX_XPANES_PANE_BORDER_FORMAT="#(echo #T | grep root && echo '#[bg=red,fg=white,underscore,bold,blink]ROOT#[default]')#[bg=cyan,fg=black][#T]#[default]"
+
+$ xpanes -t -c 'ssh {}@host' user1 root user2
+```
