@@ -1,7 +1,7 @@
 ### Default
 
 ```bash
-$ xpanes -t AAA BBB CCC
+$ xpanes -t AAAAA BBBBB CCCCC
 ```
 
 ### Show the attractive notification when the argument is `root`
