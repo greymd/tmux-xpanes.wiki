@@ -1,0 +1,4 @@
+- [ ] All the tests are passed? [TravisCI](https://travis-ci.org/greymd/tmux-xpanes)
+- [ ] Is new feature documented on README.md ?
+- [ ] Is new feature documented on `man.md` and `create.sh` is executed ?
+- [ ] Does completion file include new options?
