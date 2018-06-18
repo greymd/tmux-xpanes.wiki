@@ -1,4 +1,10 @@
-- [ ] All the tests are passed? [TravisCI](https://travis-ci.org/greymd/tmux-xpanes)
-- [ ] Is new feature documented on README.md ?
-- [ ] Is new feature documented on `man.md` and `create.sh` is executed ?
-- [ ] Does completion file include new options?
+- [ ] Are all the tests passed ? [TravisCI](https://travis-ci.org/greymd/tmux-xpanes)
+- [ ] Is new feature documented on [README.md](https://github.com/greymd/tmux-xpanes/blob/master/README.md) ?
+- [ ] Is [Exit status](https://github.com/greymd/tmux-xpanes/wiki/Exit-Status) page latest ?
+- [ ] Is new feature documented on [man.md](https://github.com/greymd/tmux-xpanes/tree/master/man) and [create.sh](https://github.com/greymd/tmux-xpanes/blob/master/man/create.sh) is executed ?
+- [ ] Does [completion file](https://github.com/greymd/tmux-xpanes/tree/master/contrib/completion) include new options ?
+- [ ] Are you sure to update tmux-xpanes.spec and bin/xpanes files and commit with "Bump version to X.X.X" ? [example](https://github.com/greymd/tmux-xpanes/commit/cf87abdf091434a228307a7d441ca340e5b0c4a9)
+- [ ] Are you sure you must to upload rpm and deb file to the release page after the release ? [example](https://github.com/greymd/tmux-xpanes/releases/tag/v2.2.3)
+- [ ] Are you sure you must to update deb file to the on the Launchpad PPA ? [link](https://github.com/greymd/tmux-xpanes-deb)
+- [ ] Are you sure to update [greymd/homebrew-tools](https://github.com/greymd/homebrew-tools) ? 
+- [ ] Are you sure to send request to update the version of [Homebrew/homebrew-core](https://github.com/Homebrew/homebrew-core) ?
