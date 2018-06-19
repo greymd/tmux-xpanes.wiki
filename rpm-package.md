@@ -1,6 +1,6 @@
 ## How to create rpm file
 
-```
+```bash
 $ git clone https://github.com/greymd/tmux-xpanes.git
 
 $ cd tmux-xpanes
