@@ -1,5 +1,5 @@
 tmux-xpanes has high portability.
-The only dependencies are tmux, bash(over 3.2) and very common UNIX commands (all of them are POSIX compliant).
+The only dependencies are tmux, bash and very common UNIX commands (all of them are POSIX compliant).
 It works if bash and tmux are installed, even it's on the alpine linux.
 
 #### [alpine linux docker image](https://hub.docker.com/_/alpine/)
