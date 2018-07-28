@@ -1,6 +1,6 @@
 Multi-byte characters are not supported
 ------------------
-It seems that only tmux 2.4 supports multibyte characters.
+It seems that only tmux 2.4 and over support multibyte characters.
 Please refer to the comment of this issue: https://github.com/greymd/tmux-xpanes/issues/21
 As for other versions, command with any multi-byte characters like this does not work.
 
