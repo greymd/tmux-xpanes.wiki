@@ -10,4 +10,5 @@ Exit Status
 | Failed to create a directory for logging. | 20          |
 | Directory for logging is not writable.    | 21          |
 | User exit the process intentionally.      | 30          |
+| Panes are closed before processing.       | 31          |
 | Necessary commands are not found.         | 127         |
