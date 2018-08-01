@@ -7,8 +7,9 @@ Exit Status
 | Undefined or General errors.              | 1           |
 | Invalid option/argument.                  | 4           |
 | Could not open tty.                       | 5           |
+| Invalid layout is specified.              | 6           |
 | Failed to create a directory for logging. | 20          |
 | Directory for logging is not writable.    | 21          |
 | User exit the process intentionally.      | 30          |
 | Panes are closed before processing.       | 31          |
-| Necessary commands are not found.         | 127         |
+| Any of dependent command is not found.    | 127         |
