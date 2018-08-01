@@ -13,7 +13,7 @@ Issue: https://github.com/greymd/tmux-xpanes/issues/21
 
 | tmux version  |
 | ------------  |
-| less than or equal to 2.3 |
+| less than 2.4 |
 
 
 Logging feature
