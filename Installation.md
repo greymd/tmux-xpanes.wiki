@@ -3,7 +3,7 @@
 #### On Debian based distros:
 
 ```
-$ wget https://github.com/greymd/tmux-xpanes/releases/download/v3.0.1/tmux-xpanes_v3.0.1.deb
+$ wget https://github.com/greymd/tmux-xpanes/releases/download/v3.1.0/tmux-xpanes_v3.1.0.deb
 $ sudo apt install tmux
 $ sudo dpkg -i tmux-xpanes_v3.1.0.deb
 ```
