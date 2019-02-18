@@ -3,9 +3,9 @@
 #### On Debian based distros:
 
 ```
-$ wget https://github.com/greymd/tmux-xpanes/releases/download/v3.1.0/tmux-xpanes_v3.1.0.deb
+$ wget https://github.com/greymd/tmux-xpanes/releases/download/v3.1.1/tmux-xpanes_v3.1.1.deb
 $ sudo apt install tmux
-$ sudo dpkg -i tmux-xpanes_v3.1.0.deb
+$ sudo dpkg -i tmux-xpanes_v3.1.1.deb
 ```
 
 #### On Ubuntu:
@@ -31,7 +31,7 @@ $ brew install tmux-xpanes
 #### On EPEL based distros:
 
 ```sh
-$ yum install https://github.com/greymd/tmux-xpanes/releases/download/v3.1.0/tmux-xpanes_v3.1.0.rpm
+$ yum install https://github.com/greymd/tmux-xpanes/releases/download/v3.1.1/tmux-xpanes_v3.1.1.rpm
 ```
 
 #### On Arch Linux based distros:
