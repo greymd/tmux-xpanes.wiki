@@ -8,3 +8,4 @@
 - [ ] Are you sure you must to update deb file to the on the Launchpad PPA ? [link](https://github.com/greymd/tmux-xpanes-deb)
 - [ ] Are you sure to update [greymd/homebrew-tools](https://github.com/greymd/homebrew-tools) ? 
 - [ ] Are you sure to send request to update the version of [Homebrew/homebrew-core](https://github.com/Homebrew/homebrew-core) ?
+- [ ] Are you sure to update [Installation](https://github.com/greymd/tmux-xpanes/wiki/Installation) page ?
