@@ -28,7 +28,7 @@ Supported Ubuntu version is [here](https://github.com/greymd/tmux-xpanes/wiki/de
 $ brew install tmux-xpanes
 ```
 
-#### On EPEL based distros:
+#### On EPEL based distros (CentOS, RHEL, Amazon Linux AMI, Amazon Linux 2):
 
 ```sh
 $ yum install https://github.com/greymd/tmux-xpanes/releases/download/v4.0.0/tmux-xpanes_v4.0.0.rpm
