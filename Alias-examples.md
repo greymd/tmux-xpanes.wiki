@@ -7,6 +7,36 @@ alias xpanes='xpanes -B "set {}"'
 
 Command example:
 ```sh
+$ xpanes -c 'echo $1-$2-$3' 'A B C' 'E F G' 'H I J' 'L M N'
+```
+
+Result:
+```
+    +-------------------------------+------------------------------+
+    │$ echo $1-$2-$3                │$ echo $1-$2-$3               │
+    │A-B-C                          │E-F-G                         │
+    │                               │                              │
+    │                               │                              │
+    │                               │                              │
+    │                               │                              │
+    +-------------------------------+------------------------------+
+    │$ echo $1-$2-$3                │$ echo $1-$2-$3               │
+    │H-I-J                          │L-M-N                         │
+    │                               │                              │
+    │                               │                              │
+    │                               │                              │
+    │                               │                              │
+    +-------------------------------+------------------------------+
+```
+
+`A` is assigned to `$1`, and `B` is `$2` as same ... due to `set` command (see [Positional parameters](https://www.gnu.org/software/bash/manual/html_node/Positional-Parameters.html)).
+Finally, `$N` variables can be refered by `-c`.
+
+
+Off-course, it works under the Pipe mode.
+
+Command example:
+```sh
 echo A B C | xpanes -c 'printf "%s,%s,%s\n" $1 $2 $3'
 ```
 
