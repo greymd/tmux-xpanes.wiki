@@ -91,3 +91,39 @@ $ xpanes 1 2 3
     @ (This pane is selected)                                     @
     +@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@+
 ```
+
+### Set pane title as you like
+
+Alias:
+```sh
+alias xpanes='xpanes -t -B "tmux select-pane -t \${TMUX_PANE} -T \"ARG:{} PID:$$\""'
+```
+
+Command example:
+
+```sh
+$ xpanes AAA BBB CCC
+```
+
+Result:
+```
+    +-------------------------------+-------------------------------+
+    │$ echo AAA                     │$ echo BBB                     │
+    │                               │                               │
+    │                               │                               │
+    │                               │                               │
+    │                               │                               │
+    │                               │                               │
+    │                               │                               │
+    │                               │                               │
+    +--ARG:AAA :PID:123-------------+--ARG:BBB :PID:123-------------+
+    │$ echo CCC                     │$ echo DDD                     │
+    │                               │                               │
+    │                               │                               │
+    │                               │                               │
+    │                               │                               │
+    │                               │                               │
+    │                               │                               │
+    │                               │                               │
+    +--ARG:CCC :PID:123-------------+--ARG:DDD :PID:123-------------+
+```
