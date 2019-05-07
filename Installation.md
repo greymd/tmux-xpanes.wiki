@@ -3,9 +3,9 @@
 #### On Debian based distros:
 
 ```
-$ wget https://github.com/greymd/tmux-xpanes/releases/download/v4.1.0/tmux-xpanes_v4.1.0.deb
+$ wget https://github.com/greymd/tmux-xpanes/releases/download/v4.1.1/tmux-xpanes_v4.1.1.deb
 $ sudo apt install tmux
-$ sudo dpkg -i tmux-xpanes_v4.1.0.deb
+$ sudo dpkg -i tmux-xpanes_v4.1.1.deb
 ```
 
 #### On Ubuntu:
@@ -31,7 +31,7 @@ $ brew install tmux-xpanes
 #### On EPEL based distros (CentOS, RHEL, Amazon Linux AMI, Amazon Linux 2):
 
 ```sh
-$ yum install https://github.com/greymd/tmux-xpanes/releases/download/v4.1.0/tmux-xpanes_v4.1.0.rpm
+$ yum install https://github.com/greymd/tmux-xpanes/releases/download/v4.1.1/tmux-xpanes_v4.1.1.rpm
 ```
 
 #### On Arch Linux based distros:
@@ -119,7 +119,7 @@ source /path/to/tmux-xpanes/activate.sh
 
 ```sh
 # Download from Github
-$ wget https://raw.githubusercontent.com/greymd/tmux-xpanes/v4.1.0/bin/xpanes -O ./xpanes
+$ wget https://raw.githubusercontent.com/greymd/tmux-xpanes/v4.1.1/bin/xpanes -O ./xpanes
 
 # Let it be executable.
 $ chmod +x ./xpanes
