@@ -31,7 +31,7 @@ $ brew install tmux-xpanes
 #### On EPEL based distros (CentOS, RHEL, Amazon Linux AMI, Amazon Linux 2):
 
 ```sh
-$ yum install https://github.com/greymd/tmux-xpanes/releases/download/v4.1.1/tmux-xpanes_v4.1.1.rpm
+$ sudo yum install https://github.com/greymd/tmux-xpanes/releases/download/v4.1.1/tmux-xpanes_v4.1.1.rpm
 ```
 
 #### On Arch Linux based distros:
