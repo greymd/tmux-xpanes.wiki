@@ -37,7 +37,7 @@ $ sudo yum install https://github.com/greymd/tmux-xpanes/releases/download/v4.1.
 #### On Arch Linux based distros:
 
 ```sh
-$ yaourt tmux-xpanes
+$ yay tmux-xpanes
 ```
 
 Please install base-devel with `pacman --sync --refresh base-devel` if necessary.
