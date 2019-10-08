@@ -14,5 +14,5 @@ $ ls $HOME/rpmbuild/RPMS/noarch/xpanes*.rpm
 /root/rpmbuild/RPMS/noarch/xpanes-4.1.1-1570533123.noarch.rpm
 
 ## Install
-$ yum localinstall $HOME/rpmbuild/RPMS/noarch/tmux-xpanes*.rpm
+$ yum localinstall $HOME/rpmbuild/RPMS/noarch/xpanes*.rpm
 ```
