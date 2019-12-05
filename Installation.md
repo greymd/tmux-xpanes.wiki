@@ -28,10 +28,19 @@ Supported Ubuntu version is [here](https://github.com/greymd/tmux-xpanes/wiki/de
 $ brew install tmux-xpanes
 ```
 
-#### On EPEL based distros (CentOS, RHEL, Amazon Linux AMI, Amazon Linux 2):
+#### With `yum` (CentOS7, RHEL7, Amazon Linux AMI, Amazon Linux 2):
 
 ```sh
 $ sudo yum install https://github.com/greymd/tmux-xpanes/releases/download/v4.1.1/tmux-xpanes_v4.1.1.rpm
+```
+
+#### With `dnf` (Fedora 30/31, RHEL8, CentOS8)
+
+```sh
+## RHEL8, CentOS8 users may need to enable EPEL8.
+$ sudo dnf install https://dl.fedoraproject.org/pub/epel/epel-release-latest-8.noarch.rpm
+
+$ sudo dnf install xpanes
 ```
 
 #### On Arch Linux based distros:
