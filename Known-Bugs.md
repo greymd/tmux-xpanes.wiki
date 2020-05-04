@@ -57,3 +57,13 @@ Logging feature provided by `--log` option does not work correctly in case of pa
 | ------------ | ------ |
 | tmux 1.8     | Logging is not started with `--stay` option. After attaching tmux session, logging starts correctly. |
 | tmux 2.3     | Because of the known bug (https://github.com/tmux/tmux/issues/594). Log files will be corrupted one. |
+
+Automated testing has never been executed
+-------------------
+
+| tmux version | 
+| ------------ | 
+| tmux 3.0     | 
+
+Because tmux 3.0 cannot be built on CI server.
+See [#141](https://github.com/greymd/tmux-xpanes/issues/141)
