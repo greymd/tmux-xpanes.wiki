@@ -63,7 +63,7 @@ Window layout gets broken
 
 | tmux version | Description |
 | ------------ | ---------- |
-| tmux 3.2a    | tmux 3.2a may report different window size under specific condition, see [#174](https://github.com/greymd/tmux-xpanes/issues/174) |
+| tmux 3.2a    | tmux 3.2a may report different window size with `--stay` option. See [#174](https://github.com/greymd/tmux-xpanes/issues/174). |
 
 Automated testing has never been executed
 -------------------
