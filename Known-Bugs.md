@@ -58,12 +58,18 @@ Logging feature provided by `--log` option does not work correctly in case of pa
 | tmux 1.8     | Logging is not started with `--stay` option. After attaching tmux session, logging starts correctly. |
 | tmux 2.3     | Because of the known bug (https://github.com/tmux/tmux/issues/594). Log files will be corrupted one. |
 
+Window layout gets broken
+-------------------
+
+| tmux version | Description |
+| ------------ | ---------- |
+| tmux 3.2a    | tmux 3.2a may report different window size under specific condition, see [#174](https://github.com/greymd/tmux-xpanes/issues/174) |
+
 Automated testing has never been executed
 -------------------
 
 | tmux version | Background |
 | ------------ | ---------- |
 | tmux 3.0     | Because tmux 3.0 cannot be built on CI server. See [#141](https://github.com/greymd/tmux-xpanes/issues/141) |
-| tmux 3.2a    | Reported window size becomes incorrect with `--stay` option, see [#174] |
 
 
