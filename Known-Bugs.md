@@ -71,5 +71,6 @@ Automated testing has never been executed
 | tmux version | Background |
 | ------------ | ---------- |
 | tmux 3.0     | Because tmux 3.0 cannot be built on CI server. See [#141](https://github.com/greymd/tmux-xpanes/issues/141) |
+| tmux 3.2a     | Due to issue [#174](https://github.com/greymd/tmux-xpanes/issues/174). |
 
 
