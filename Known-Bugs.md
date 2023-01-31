@@ -61,9 +61,9 @@ Logging feature provided by `--log` option does not work correctly in case of pa
 Automated testing has never been executed
 -------------------
 
-| tmux version | 
-| ------------ | 
-| tmux 3.0     | 
+| tmux version | Background |
+| ------------ | ---------- |
+| tmux 3.0     | Because tmux 3.0 cannot be built on CI server. See [#141](https://github.com/greymd/tmux-xpanes/issues/141) |
+| tmux 3.2a    | Reported window size becomes incorrect with `--stay` option, see [#174] |
 
-Because tmux 3.0 cannot be built on CI server.
-See [#141](https://github.com/greymd/tmux-xpanes/issues/141)
+
