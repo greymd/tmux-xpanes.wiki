@@ -9,7 +9,7 @@ $ yes terminal-parrot | head -n 25 | xpanes -e
 ### [sl](https://github.com/mtoyoda/sl)
 
 ```
-$ yes 'sl -l' | head | xpanes -se -R10
+$ yes 'sleep 0.$(( RANDOM % 10 )); sl -l' | head | xpanes -se -R10
 ```
 
 ![sl_movie.gif](https://raw.githubusercontent.com/wiki/greymd/tmux-xpanes/img/sl_movie.gif)
